@@ -1,4 +1,4 @@
-# Домашнее задание к работе 12 (Вариант 13)
+# Домашнее задание к работе 13 (Вариант 13)
 
 ## Условие задачи
 <img width="652" height="75" alt="image" src="https://github.com/user-attachments/assets/2e86bcbb-9c03-470d-9a60-b1b0e34f7f2b" />
